@@ -6,5 +6,10 @@ description = "Knowledge distillation for ternary networks — teacher signals c
 license = "MIT"
 repository = "https://github.com/SuperInstance/ternary-distill"
 
+homepage = "https://github.com/SuperInstance/ternary-distill"
+documentation = "https://docs.rs/ternary-distill"
+readme = "README.md"
+keywords = ["ternary", "distill", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 ternary-types = { git = "https://github.com/SuperInstance/ternary-types.git", features = ["std"] }
